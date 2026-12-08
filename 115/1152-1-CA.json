@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 621,
+    "total": 623,
     "items": [
         {
             "scr_selcode": "0043",
@@ -9088,6 +9088,29 @@
             "scr_date": "全學期"
         },
         {
+            "scr_selcode": "3412",
+            "sub_id3": "MATH4083",
+            "sub_name": "專業實習(三)",
+            "scr_credit": 9.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "應數四甲",
+            "scr_period": "(五)00       李詠玄",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4013,
+            "cls_id": "CS01141",
+            "sub_id": "43039",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "李詠玄",
+            "scr_date": "全學期"
+        },
+        {
             "scr_selcode": "2341",
             "sub_id3": "MATH4080",
             "sub_name": "建模與模擬",
@@ -9177,6 +9200,29 @@
             "scr_ldl": "課堂教學",
             "scr_english": "N",
             "scr_teacher": "蕭建宏",
+            "scr_date": "全學期"
+        },
+        {
+            "scr_selcode": "3412",
+            "sub_id3": "MATH4083",
+            "sub_name": "專業實習(三)",
+            "scr_credit": 9.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "應數四乙",
+            "scr_period": "(五)00       李詠玄",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4013,
+            "cls_id": "CS01142",
+            "sub_id": "43039",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "李詠玄",
             "scr_date": "全學期"
         },
         {

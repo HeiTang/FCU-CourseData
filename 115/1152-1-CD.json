@@ -1415,7 +1415,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "土木三乙",
-            "scr_period": "(二)03-04 語307 曾韋禎",
+            "scr_period": "(五)01-02 工303 曾韋禎",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -4267,7 +4267,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "運輸物流二甲",
-            "scr_period": "(四)07-09 紀105",
+            "scr_period": "(四)07-09 紀105 黃文通",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": null,
@@ -4277,7 +4277,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "黃文通",
             "scr_date": "全學期"
         },
         {
@@ -4290,7 +4290,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "運輸物流二甲",
-            "scr_period": "(三)09-11 紀209A",
+            "scr_period": "(三)09-11 紀209A 林宜靜",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -4300,7 +4300,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林宜靜",
             "scr_date": "全學期"
         },
         {
@@ -4566,7 +4566,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "運輸物流二乙",
-            "scr_period": "(四)07-09 紀105",
+            "scr_period": "(四)07-09 紀105 黃文通",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": null,
@@ -4576,7 +4576,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "黃文通",
             "scr_date": "全學期"
         },
         {
@@ -4589,7 +4589,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "運輸物流二乙",
-            "scr_period": "(三)09-11 紀209A",
+            "scr_period": "(三)09-11 紀209A 林宜靜",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -4599,7 +4599,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林宜靜",
             "scr_date": "全學期"
         },
         {
@@ -4819,7 +4819,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "運輸物流三甲",
-            "scr_period": "(二)06-08 紀110",
+            "scr_period": "(二)06-08 紀110 陳雅雯",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -4829,7 +4829,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "陳雅雯",
             "scr_date": "全學期"
         },
         {
@@ -5003,7 +5003,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "運輸物流三乙",
-            "scr_period": "(二)06-08 紀110",
+            "scr_period": "(二)06-08 紀110 陳雅雯",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -5013,7 +5013,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "陳雅雯",
             "scr_date": "全學期"
         },
         {
@@ -5026,7 +5026,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "運輸物流四甲",
-            "scr_period": "(三)08-10 紀104",
+            "scr_period": "(三)08-10 紀104 張柏毅",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -5036,7 +5036,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "張柏毅",
             "scr_date": "全學期"
         },
         {
@@ -5072,7 +5072,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "運輸物流四乙",
-            "scr_period": "(三)08-10 紀104",
+            "scr_period": "(三)08-10 紀104 張柏毅",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -5082,7 +5082,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "張柏毅",
             "scr_date": "全學期"
         },
         {
