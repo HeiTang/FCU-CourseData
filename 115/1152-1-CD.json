@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 350,
+    "total": 352,
     "items": [
         {
             "scr_selcode": "0814",
@@ -81,7 +81,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "建設學院綜合班",
-            "scr_period": "(四)07-09 紀111 林秉賢",
+            "scr_period": "(四)07-09 紀111 林秉賢,黃志彰",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": "水土環境經理學分學程課程，權責單位為水利系",
@@ -91,7 +91,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": "林秉賢",
+            "scr_teacher": "林秉賢,黃志彰",
             "scr_date": "全學期"
         },
         {
@@ -219,7 +219,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "建設學院綜合班",
-            "scr_period": "(四)11-13 紀105 陳晉照",
+            "scr_period": "(四)11-13 紀105 陳晉照,陳明陀",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": "水土環境經理學分學程課程，權責單位為水利系",
@@ -229,7 +229,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": "陳晉照",
+            "scr_teacher": "陳晉照,陳明陀",
             "scr_date": "全學期"
         },
         {
@@ -2657,7 +2657,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保二甲",
-            "scr_period": "(三)03-04 學319",
+            "scr_period": "(三)03-04 學319 廖一璋",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": null,
@@ -2667,7 +2667,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "廖一璋",
             "scr_date": "全學期"
         },
         {
@@ -2749,7 +2749,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保二甲",
-            "scr_period": "(一)02     紀302(電腦實習室) (一)02     紀303(電腦實習室) (一)03     紀302(電腦實習室) (一)03     紀303(電腦實習室) (一)04     紀302(電腦實習室) (一)04     紀303(電腦實習室)",
+            "scr_period": "(一)02     紀302(電腦實習室) (一)02     紀303(電腦實習室) (一)03     紀302(電腦實習室) (一)03     紀303(電腦實習室) (一)04     紀302(電腦實習室) (一)04     紀303(電腦實習室) 鄭紘凱",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -2759,7 +2759,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "鄭紘凱",
             "scr_date": "全學期"
         },
         {
@@ -2933,7 +2933,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保二乙",
-            "scr_period": "(三)03-04 學319",
+            "scr_period": "(三)03-04 學319 廖一璋",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": null,
@@ -2943,7 +2943,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "廖一璋",
             "scr_date": "全學期"
         },
         {
@@ -3025,7 +3025,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保二乙",
-            "scr_period": "(一)02     紀302(電腦實習室) (一)02     紀303(電腦實習室) (一)03     紀302(電腦實習室) (一)03     紀303(電腦實習室) (一)04     紀302(電腦實習室) (一)04     紀303(電腦實習室)",
+            "scr_period": "(一)02     紀302(電腦實習室) (一)02     紀303(電腦實習室) (一)03     紀302(電腦實習室) (一)03     紀303(電腦實習室) (一)04     紀302(電腦實習室) (一)04     紀303(電腦實習室) 鄭紘凱",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -3035,7 +3035,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "鄭紘凱",
             "scr_date": "全學期"
         },
         {
@@ -3140,7 +3140,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保三甲",
-            "scr_period": "(一)11-12 忠501 (一)13     忠611(電腦實習室)",
+            "scr_period": "(一)11-12 忠501 (一)13     忠611(電腦實習室) 邱騰誼",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -3150,7 +3150,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "邱騰誼",
             "scr_date": "全學期"
         },
         {
@@ -3163,7 +3163,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保三甲",
-            "scr_period": "(三)10-11 理109",
+            "scr_period": "(三)10-11 理109 陳廣祥",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -3173,7 +3173,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "陳廣祥",
             "scr_date": "全學期"
         },
         {
@@ -3186,7 +3186,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保三甲",
-            "scr_period": "(四)10     理109",
+            "scr_period": "(四)10     理109 黃志彰",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -3196,7 +3196,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "黃志彰",
             "scr_date": "全學期"
         },
         {
@@ -3347,7 +3347,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保三乙",
-            "scr_period": "(一)11-12 忠501 (一)13     忠611(電腦實習室)",
+            "scr_period": "(一)11-12 忠501 (一)13     忠611(電腦實習室) 邱騰誼",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -3357,7 +3357,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "邱騰誼",
             "scr_date": "全學期"
         },
         {
@@ -3370,7 +3370,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保三乙",
-            "scr_period": "(三)10-11 理109",
+            "scr_period": "(三)10-11 理109 陳廣祥",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -3380,7 +3380,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "陳廣祥",
             "scr_date": "全學期"
         },
         {
@@ -3393,7 +3393,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "水利資保三乙",
-            "scr_period": "(四)10     理109",
+            "scr_period": "(四)10     理109 黃志彰",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -3403,7 +3403,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "黃志彰",
             "scr_date": "全學期"
         },
         {
@@ -6926,6 +6926,29 @@
             "scr_date": "全學期"
         },
         {
+            "scr_selcode": "3416",
+            "sub_id3": "LAND3018",
+            "sub_name": "行政法",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "土管二甲",
+            "scr_period": "(五)05-07 紀111 鄭明政",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4608,
+            "cls_id": "CM03121",
+            "sub_id": "98090",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "鄭明政",
+            "scr_date": "全學期"
+        },
+        {
             "scr_selcode": "2256",
             "sub_id3": "GEID0010",
             "sub_name": "班級活動",
@@ -7268,6 +7291,29 @@
             "scr_ldl": "課堂教學",
             "scr_english": "N",
             "scr_teacher": "方怡仁",
+            "scr_date": "全學期"
+        },
+        {
+            "scr_selcode": "3416",
+            "sub_id3": "LAND3018",
+            "sub_name": "行政法",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "土管二乙",
+            "scr_period": "(五)05-07 紀111 鄭明政",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4608,
+            "cls_id": "CM03122",
+            "sub_id": "98090",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "鄭明政",
             "scr_date": "全學期"
         },
         {
