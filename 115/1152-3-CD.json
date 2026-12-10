@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 49,
+    "total": 51,
     "items": [
         {
             "scr_selcode": "0951",
@@ -440,6 +440,29 @@
             "scr_date": "全學期"
         },
         {
+            "scr_selcode": "3417",
+            "sub_id3": "TLOG6021",
+            "sub_name": "運輸專業實習(二)",
+            "scr_credit": 9.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "運輸物流碩一",
+            "scr_period": "(五)00       吳佳真,蘇昭銘,洪百賢,郭仲偉",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4606,
+            "cls_id": "CM02310",
+            "sub_id": "58953",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "吳佳真,蘇昭銘,洪百賢,郭仲偉",
+            "scr_date": "全學期"
+        },
+        {
             "scr_selcode": "2235",
             "sub_id3": "TLOG7990",
             "sub_name": "碩士論文",
@@ -460,6 +483,29 @@
             "scr_ldl": "課堂教學",
             "scr_english": "N",
             "scr_teacher": "郭仲偉",
+            "scr_date": "全學期"
+        },
+        {
+            "scr_selcode": "3417",
+            "sub_id3": "TLOG6021",
+            "sub_name": "運輸專業實習(二)",
+            "scr_credit": 9.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "運輸物流碩二",
+            "scr_period": "(五)00       吳佳真,蘇昭銘,洪百賢,郭仲偉",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4606,
+            "cls_id": "CM02320",
+            "sub_id": "58953",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "吳佳真,蘇昭銘,洪百賢,郭仲偉",
             "scr_date": "全學期"
         },
         {
