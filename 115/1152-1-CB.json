@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 664,
+    "total": 666,
     "items": [
         {
             "scr_selcode": "0067",
@@ -5785,7 +5785,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿二甲",
-            "scr_period": "(一)11-13 商403",
+            "scr_period": "(一)11-13 商403 黃鼎恩",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -5795,7 +5795,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "黃鼎恩",
             "scr_date": "全學期"
         },
         {
@@ -6199,7 +6199,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿二乙",
-            "scr_period": "(一)11-13 商403",
+            "scr_period": "(一)11-13 商403 黃鼎恩",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -6209,7 +6209,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "黃鼎恩",
             "scr_date": "全學期"
         },
         {
@@ -6613,7 +6613,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿二丙",
-            "scr_period": "(一)11-13 商403",
+            "scr_period": "(一)11-13 商403 黃鼎恩",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -6623,7 +6623,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "黃鼎恩",
             "scr_date": "全學期"
         },
         {
@@ -6751,7 +6751,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三甲",
-            "scr_period": "(四)07-09 忠B05",
+            "scr_period": "(四)07-09 忠B05 蔡惠娟",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -6761,7 +6761,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "蔡惠娟",
             "scr_date": "全學期"
         },
         {
@@ -6820,7 +6820,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三甲",
-            "scr_period": "(四)02-04 忠B08",
+            "scr_period": "(四)02-04 忠B08 凃雅玲",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -6830,7 +6830,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "凃雅玲",
             "scr_date": "全學期"
         },
         {
@@ -6889,7 +6889,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三甲",
-            "scr_period": "(三)06-08 商401",
+            "scr_period": "(三)06-08 商401 林詠龍",
             "scr_precnt": 70.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -6899,7 +6899,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林詠龍",
             "scr_date": "全學期"
         },
         {
@@ -7004,7 +7004,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三乙",
-            "scr_period": "(四)07-09 忠B05",
+            "scr_period": "(四)07-09 忠B05 蔡惠娟",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7014,7 +7014,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "蔡惠娟",
             "scr_date": "全學期"
         },
         {
@@ -7073,7 +7073,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三乙",
-            "scr_period": "(四)02-04 忠B08",
+            "scr_period": "(四)02-04 忠B08 凃雅玲",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7083,7 +7083,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "凃雅玲",
             "scr_date": "全學期"
         },
         {
@@ -7142,7 +7142,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三乙",
-            "scr_period": "(三)06-08 商401",
+            "scr_period": "(三)06-08 商401 林詠龍",
             "scr_precnt": 70.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7152,7 +7152,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林詠龍",
             "scr_date": "全學期"
         },
         {
@@ -7257,7 +7257,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三丙",
-            "scr_period": "(四)07-09 忠B05",
+            "scr_period": "(四)07-09 忠B05 蔡惠娟",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7267,7 +7267,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "蔡惠娟",
             "scr_date": "全學期"
         },
         {
@@ -7326,7 +7326,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三丙",
-            "scr_period": "(四)02-04 忠B08",
+            "scr_period": "(四)02-04 忠B08 凃雅玲",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7336,7 +7336,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "凃雅玲",
             "scr_date": "全學期"
         },
         {
@@ -7395,7 +7395,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿三丙",
-            "scr_period": "(三)06-08 商401",
+            "scr_period": "(三)06-08 商401 林詠龍",
             "scr_precnt": 70.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7405,7 +7405,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林詠龍",
             "scr_date": "全學期"
         },
         {
@@ -7510,7 +7510,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿四甲",
-            "scr_period": "(五)07-09 資電B02",
+            "scr_period": "(五)07-09 資電B02 林正璽",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7520,7 +7520,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林正璽",
             "scr_date": "全學期"
         },
         {
@@ -7579,7 +7579,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿四甲",
-            "scr_period": "(四)06-08 忠B08",
+            "scr_period": "(四)06-08 忠B08 鄧天強",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7589,7 +7589,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "鄧天強",
             "scr_date": "全學期"
         },
         {
@@ -7648,7 +7648,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿四乙",
-            "scr_period": "(五)07-09 資電B02",
+            "scr_period": "(五)07-09 資電B02 林正璽",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7658,7 +7658,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林正璽",
             "scr_date": "全學期"
         },
         {
@@ -7717,7 +7717,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿四乙",
-            "scr_period": "(四)06-08 忠B08",
+            "scr_period": "(四)06-08 忠B08 鄧天強",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7727,7 +7727,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "鄧天強",
             "scr_date": "全學期"
         },
         {
@@ -7786,7 +7786,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿四丙",
-            "scr_period": "(五)07-09 資電B02",
+            "scr_period": "(五)07-09 資電B02 林正璽",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7796,7 +7796,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林正璽",
             "scr_date": "全學期"
         },
         {
@@ -7855,7 +7855,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "國貿四丙",
-            "scr_period": "(四)06-08 忠B08",
+            "scr_period": "(四)06-08 忠B08 鄧天強",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7865,7 +7865,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "鄧天強",
             "scr_date": "全學期"
         },
         {
@@ -8536,6 +8536,29 @@
             "scr_date": "全學期"
         },
         {
+            "scr_selcode": "3424",
+            "sub_id3": "PF2043",
+            "sub_name": "財政金融議題導讀",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "財稅二甲",
+            "scr_period": "(二)02-04 商409 黃瓊如",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4104,
+            "cls_id": "CB05121",
+            "sub_id": "37651",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "黃瓊如",
+            "scr_date": "全學期"
+        },
+        {
             "scr_selcode": "0413",
             "sub_id3": "GEID0010",
             "sub_name": "班級活動",
@@ -8740,6 +8763,29 @@
             "scr_ldl": "課堂教學",
             "scr_english": "N",
             "scr_teacher": "余慧娟",
+            "scr_date": "全學期"
+        },
+        {
+            "scr_selcode": "3424",
+            "sub_id3": "PF2043",
+            "sub_name": "財政金融議題導讀",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "財稅二乙",
+            "scr_period": "(二)02-04 商409 黃瓊如",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4104,
+            "cls_id": "CB05122",
+            "sub_id": "37651",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "黃瓊如",
             "scr_date": "全學期"
         },
         {
