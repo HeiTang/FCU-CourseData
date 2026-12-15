@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 352,
+    "total": 354,
     "items": [
         {
             "scr_selcode": "0814",
@@ -4833,6 +4833,29 @@
             "scr_date": "全學期"
         },
         {
+            "scr_selcode": "3431",
+            "sub_id3": "TLOG4110",
+            "sub_name": "汽車客運經營管理實務",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "運輸物流三甲",
+            "scr_period": "(三)08-10 忠303",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": "羅乙棋老師授課",
+            "unt_ls": 4606,
+            "cls_id": "CM02131",
+            "sub_id": "17408",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": " ",
+            "scr_date": "全學期"
+        },
+        {
             "scr_selcode": "2221",
             "sub_id3": "TLOG3017",
             "sub_name": "智慧型運輸系統",
@@ -5014,6 +5037,29 @@
             "scr_ldl": "課堂教學",
             "scr_english": "N",
             "scr_teacher": "陳雅雯",
+            "scr_date": "全學期"
+        },
+        {
+            "scr_selcode": "3431",
+            "sub_id3": "TLOG4110",
+            "sub_name": "汽車客運經營管理實務",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "運輸物流三乙",
+            "scr_period": "(三)08-10 忠303",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": "羅乙棋老師授課",
+            "unt_ls": 4606,
+            "cls_id": "CM02132",
+            "sub_id": "17408",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": " ",
             "scr_date": "全學期"
         },
         {
@@ -6774,7 +6820,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "土管二甲",
-            "scr_period": "(三)06-08 行政二館307 張育端,林宏澔",
+            "scr_period": "(三)06-08 行政二館307 林宏澔",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -6784,7 +6830,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": "張育端,林宏澔",
+            "scr_teacher": "林宏澔",
             "scr_date": "全學期"
         },
         {
@@ -7142,7 +7188,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "土管二乙",
-            "scr_period": "(三)06-08 行政二館307 張育端,林宏澔",
+            "scr_period": "(三)06-08 行政二館307 林宏澔",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7152,7 +7198,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": "張育端,林宏澔",
+            "scr_teacher": "林宏澔",
             "scr_date": "全學期"
         },
         {

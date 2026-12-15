@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 35,
+    "total": 34,
     "items": [
         {
             "scr_selcode": "1158",
@@ -196,7 +196,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "工業博一",
-            "scr_period": "(五)08-10 待排 蕭堯仁,王逸琦,唐國豪",
+            "scr_period": "(五)08-10 未排教室 蕭堯仁,周育樂,王逸琦,唐國豪",
             "scr_precnt": 10.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -206,7 +206,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": "蕭堯仁,王逸琦,唐國豪",
+            "scr_teacher": "蕭堯仁,周育樂,王逸琦,唐國豪",
             "scr_date": "全學期"
         },
         {
@@ -693,29 +693,6 @@
             "scr_date": "全學期"
         },
         {
-            "scr_selcode": "2405",
-            "sub_id3": "EES6092",
-            "sub_name": "專題討論(二)",
-            "scr_credit": 1.0,
-            "scj_scr_mso": "必修",
-            "scr_examid": "否",
-            "scr_examfn": "否",
-            "scr_exambf": "否",
-            "cls_name": "環境博一",
-            "scr_period": "(一)06     待排 劉政樺,吳俊哲",
-            "scr_precnt": 0.0,
-            "scr_acptcnt": 0.0,
-            "scr_remarks": "碩博班合班上課",
-            "unt_ls": 4014,
-            "cls_id": "CS02410",
-            "sub_id": "43140",
-            "scr_dup": "001",
-            "scr_ldl": "課堂教學",
-            "scr_english": "N",
-            "scr_teacher": "劉政樺,吳俊哲",
-            "scr_date": "全學期"
-        },
-        {
             "scr_selcode": "2406",
             "sub_id3": "EES8990",
             "sub_name": "博士論文",
@@ -748,7 +725,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "材料博一",
-            "scr_period": "(一)06-08 學209 張育誠",
+            "scr_period": "(一)06-08 學209 周佳滿,張育誠",
             "scr_precnt": 10.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -758,7 +735,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": "張育誠",
+            "scr_teacher": "周佳滿,張育誠",
             "scr_date": "全學期"
         },
         {
