@@ -81,7 +81,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "室設進修一",
-            "scr_period": "(六)06-09 待排 凃昭伃,楊淨伍,莊澤均,林衍良",
+            "scr_period": "(六)06-09 忠516(建製圖室) 凃昭伃,楊淨伍,莊澤均,林衍良",
             "scr_precnt": 100.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": "不開放外系選修",
@@ -127,7 +127,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "室設進修一",
-            "scr_period": "(一)11-12 行209",
+            "scr_period": "(一)11-12 行209 陳鼎岳",
             "scr_precnt": 45.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -137,7 +137,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "陳鼎岳",
             "scr_date": "全學期"
         },
         {
@@ -219,7 +219,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "室設進修二",
-            "scr_period": "(六)06-09 待排 蔡佩娟,葉建甫,林建帆",
+            "scr_period": "(六)06-09 忠516(建製圖室) 蔡佩娟,葉建甫,林建帆",
             "scr_precnt": 100.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": "不開放外系選修",
@@ -403,7 +403,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "室設進修三",
-            "scr_period": "(六)06-09 待排 蕭俊碩,邱嫈蓮",
+            "scr_period": "(六)06-09 忠516(建製圖室) 蕭俊碩,邱嫈蓮",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": "不開放外系選修",
@@ -426,7 +426,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "室設進修三",
-            "scr_period": "(五)11-12 行211",
+            "scr_period": "(五)11-12 行211 許瑞銘",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": null,
@@ -436,7 +436,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "許瑞銘",
             "scr_date": "全學期"
         },
         {
@@ -472,7 +472,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "室設進修三",
-            "scr_period": "(二)11-12 行209",
+            "scr_period": "(二)11-12 行209 張起林",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -482,7 +482,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "張起林",
             "scr_date": "全學期"
         },
         {
@@ -541,7 +541,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "室設進修四",
-            "scr_period": "(六)01-04 待排 (六)06-09 待排 李元榮,杜方中,徐光華",
+            "scr_period": "(六)01-04 忠516(建製圖室) (六)06-09 忠516(建製圖室) 李元榮,杜方中,徐光華",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": "不開放外系選修",
@@ -587,7 +587,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "室設進修四",
-            "scr_period": "(一)11-12 行205",
+            "scr_period": "(一)11-12 行205 林麗菁",
             "scr_precnt": 45.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -597,7 +597,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "林麗菁",
             "scr_date": "全學期"
         }
     ]

@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 102,
+    "total": 103,
     "items": [
         {
             "scr_selcode": "0052",
@@ -483,6 +483,29 @@
             "scr_ldl": "課堂教學",
             "scr_english": "N",
             "scr_teacher": "伍廷蔚",
+            "scr_date": "全學期"
+        },
+        {
+            "scr_selcode": "3432",
+            "sub_id3": "INEN6079",
+            "sub_name": "專案管理",
+            "scr_credit": 1.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "工業碩二",
+            "scr_period": "(四)06     工504 林棋瑋",
+            "scr_precnt": 30.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": null,
+            "unt_ls": 4003,
+            "cls_id": "CE06320",
+            "sub_id": "43040",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": "林棋瑋",
             "scr_date": "全學期"
         },
         {
@@ -1852,7 +1875,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "光電碩一",
-            "scr_period": "(三)06-08 理101 林文凱",
+            "scr_period": "(三)06-08 理101 邱爾德,林文凱",
             "scr_precnt": 40.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -1862,7 +1885,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": "林文凱",
+            "scr_teacher": "邱爾德,林文凱",
             "scr_date": "全學期"
         },
         {
@@ -1944,7 +1967,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "光電碩二",
-            "scr_period": "(四)06-08 理101",
+            "scr_period": "(四)06-08 理101 鄭榮安",
             "scr_precnt": 40.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -1954,7 +1977,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "鄭榮安",
             "scr_date": "全學期"
         },
         {
