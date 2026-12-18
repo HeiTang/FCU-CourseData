@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 253,
+    "total": 252,
     "items": [
         {
             "scr_selcode": "2578",
@@ -529,29 +529,6 @@
             "scr_ldl": "課堂教學",
             "scr_english": "N",
             "scr_teacher": "王建雄",
-            "scr_date": "全學期"
-        },
-        {
-            "scr_selcode": "2826",
-            "sub_id3": "GEW1037",
-            "sub_name": "國際視野 - 未來思維策略",
-            "scr_credit": 2.0,
-            "scj_scr_mso": "選修",
-            "scr_examid": "否",
-            "scr_examfn": "否",
-            "scr_exambf": "否",
-            "cls_name": "通識選修",
-            "scr_period": "(四)06-07 人B119A 路威",
-            "scr_precnt": 40.0,
-            "scr_acptcnt": 0.0,
-            "scr_remarks": "This course is taught in English. Please check with each department whether it is included in the graduation credits.",
-            "unt_ls": 8888,
-            "cls_id": "XC07111",
-            "sub_id": "42907",
-            "scr_dup": "001",
-            "scr_ldl": "課堂教學",
-            "scr_english": "Y",
-            "scr_teacher": "路威",
             "scr_date": "全學期"
         },
         {
