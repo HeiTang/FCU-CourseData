@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 623,
+    "total": 624,
     "items": [
         {
             "scr_selcode": "1967",
@@ -1093,17 +1093,17 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "資訊一丙",
-            "scr_period": "(三)08-09 資電403 (五)01     資電519 楊鎮安",
+            "scr_period": "(一)06-07 語301 (五)01     資電519",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
-            "scr_remarks": " ",
+            "scr_remarks": "林全財老師授課",
             "unt_ls": 4501,
             "cls_id": "CE07113",
             "sub_id": "75850",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": "楊鎮安",
+            "scr_teacher": " ",
             "scr_date": "全學期"
         },
         {
@@ -1174,6 +1174,29 @@
             "scr_english": "N",
             "scr_teacher": "林佩蓉",
             "scr_date": "2027/04/19 ~ 2027/06/11"
+        },
+        {
+            "scr_selcode": "3436",
+            "sub_id3": "IEE1006",
+            "sub_name": "邏輯設計",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "必修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "資訊一合",
+            "scr_period": "(一)02-04 資電410",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": "林全財老師授課。重補修綜合班。",
+            "unt_ls": 4501,
+            "cls_id": "CE07119",
+            "sub_id": "75850",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": " ",
+            "scr_date": "全學期"
         },
         {
             "scr_selcode": "1253",
