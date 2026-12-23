@@ -44,7 +44,7 @@
             "sub_id": "26444",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "季廷恩",
             "scr_date": "全學期"
         },
@@ -90,7 +90,7 @@
             "sub_id": "51800",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "林敬傑",
             "scr_date": "全學期"
         },
@@ -550,7 +550,7 @@
             "sub_id": "50218",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "葉德輝",
             "scr_date": "全學期"
         },
@@ -748,7 +748,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "電機一(SJSU)",
-            "scr_period": "(一)09     資電502 (四)06-07 資電502 陳德生",
+            "scr_period": "(一)09     V003教室(共善樓) (四)06-07 資電502 陳德生",
             "scr_precnt": 72.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -918,7 +918,7 @@
             "sub_id": "26392",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "王益文",
             "scr_date": "全學期"
         },
@@ -1001,7 +1001,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "資工一(SFSU)",
-            "scr_period": "(一)09     資電502 (四)06-07 資電502 陳德生",
+            "scr_period": "(一)09     V003教室(共善樓) (四)06-07 資電502 陳德生",
             "scr_precnt": 72.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -1056,7 +1056,7 @@
             "sub_id": "50212",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "梁辰睿",
             "scr_date": "全學期"
         },
@@ -1079,7 +1079,7 @@
             "sub_id": "66250",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "沈祖望",
             "scr_date": "全學期"
         },
@@ -1102,7 +1102,7 @@
             "sub_id": "68702",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "林育德",
             "scr_date": "全學期"
         },
@@ -1125,7 +1125,7 @@
             "sub_id": "97860",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "李麗秋",
             "scr_date": "全學期"
         },
@@ -1148,7 +1148,7 @@
             "sub_id": "00028",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "許芳榮",
             "scr_date": "全學期"
         },
@@ -1171,7 +1171,7 @@
             "sub_id": "17668",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": " ",
             "scr_date": "全學期"
         },
@@ -1194,7 +1194,7 @@
             "sub_id": "17669",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": " ",
             "scr_date": "全學期"
         },
@@ -1240,7 +1240,7 @@
             "sub_id": "26392",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "王益文",
             "scr_date": "全學期"
         },
@@ -1263,7 +1263,7 @@
             "sub_id": "38550",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "何艷宏",
             "scr_date": "全學期"
         },
@@ -1286,7 +1286,7 @@
             "sub_id": "11593",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "藍濤",
             "scr_date": "全學期"
         },
@@ -1300,7 +1300,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "資工二(SFSU)",
-            "scr_period": "(二)08     V008教室(共善樓) (三)08     V008教室(共善樓) (四)03-04 V008教室(共善樓) 周兆龍",
+            "scr_period": "(三)08     V008教室(共善樓) (四)03-04 V008教室(共善樓) 周兆龍",
             "scr_precnt": 30.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -1309,7 +1309,7 @@
             "sub_id": "40504",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "周兆龍",
             "scr_date": "全學期"
         },
@@ -1323,7 +1323,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "資工二(SFSU)",
-            "scr_period": "(二)09     行政二館104-電腦實習室 (三)09-10 行政二館104-電腦實習室 林立謙",
+            "scr_period": "(二)08     資電118(電腦實習室) (三)09-10 行政二館104-電腦實習室 林立謙",
             "scr_precnt": 30.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -1332,7 +1332,7 @@
             "sub_id": "59472",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "林立謙",
             "scr_date": "全學期"
         },
@@ -1355,7 +1355,7 @@
             "sub_id": "59750",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "林明言",
             "scr_date": "全學期"
         },
@@ -1378,7 +1378,7 @@
             "sub_id": "70550",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "林立謙",
             "scr_date": "全學期"
         },
@@ -1424,7 +1424,7 @@
             "sub_id": "39110",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "簡士超,裴紹武",
             "scr_date": "全學期"
         },
@@ -1447,7 +1447,7 @@
             "sub_id": "50212",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "丁美靜",
             "scr_date": "全學期"
         },
@@ -1470,7 +1470,7 @@
             "sub_id": "51901",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "邱安安",
             "scr_date": "全學期"
         },
@@ -1493,7 +1493,7 @@
             "sub_id": "57552",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "顏厚棟",
             "scr_date": "全學期"
         },
@@ -1516,7 +1516,7 @@
             "sub_id": "97860",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "劉怡君",
             "scr_date": "全學期"
         },
@@ -1562,7 +1562,7 @@
             "sub_id": "37750",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "武氏紅芳",
             "scr_date": "全學期"
         },
@@ -1585,7 +1585,7 @@
             "sub_id": "45100",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "黃禮林",
             "scr_date": "全學期"
         },
@@ -1608,7 +1608,7 @@
             "sub_id": "62085",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "鍾冬川",
             "scr_date": "全學期"
         },
@@ -1631,7 +1631,7 @@
             "sub_id": "98178",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "牟德明",
             "scr_date": "全學期"
         },
@@ -1654,7 +1654,7 @@
             "sub_id": "41870",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "牟德明",
             "scr_date": "全學期"
         },
@@ -1677,7 +1677,7 @@
             "sub_id": "62621",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": " ",
             "scr_date": "全學期"
         },
@@ -1691,7 +1691,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "資工一(Monash)",
-            "scr_period": "(一)09     資電502 (四)06-07 資電502 陳德生",
+            "scr_period": "(一)09     V003教室(共善樓) (四)06-07 資電502 陳德生",
             "scr_precnt": 72.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -1723,7 +1723,7 @@
             "sub_id": "50212",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "梁辰睿",
             "scr_date": "全學期"
         },
@@ -1746,7 +1746,7 @@
             "sub_id": "66250",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "沈祖望",
             "scr_date": "全學期"
         },
@@ -1769,7 +1769,7 @@
             "sub_id": "00028",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "許芳榮",
             "scr_date": "全學期"
         },
@@ -1815,7 +1815,7 @@
             "sub_id": "17668",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": " ",
             "scr_date": "全學期"
         },
@@ -1838,7 +1838,7 @@
             "sub_id": "17669",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": " ",
             "scr_date": "全學期"
         },
@@ -1861,7 +1861,7 @@
             "sub_id": "68702",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "魏秀娟",
             "scr_date": "全學期"
         },
@@ -1884,7 +1884,7 @@
             "sub_id": "97860",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "季廷恩",
             "scr_date": "全學期"
         },
@@ -1907,7 +1907,7 @@
             "sub_id": "26392",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "王益文",
             "scr_date": "全學期"
         },
@@ -1953,7 +1953,7 @@
             "sub_id": "11593",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "藍濤",
             "scr_date": "全學期"
         },
@@ -1967,7 +1967,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "資工二(Monash)",
-            "scr_period": "(二)08     V008教室(共善樓) (三)08     V008教室(共善樓) (四)03-04 V008教室(共善樓) 周兆龍",
+            "scr_period": "(三)08     V008教室(共善樓) (四)03-04 V008教室(共善樓) 周兆龍",
             "scr_precnt": 30.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -1976,7 +1976,7 @@
             "sub_id": "40504",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "周兆龍",
             "scr_date": "全學期"
         },
@@ -1990,7 +1990,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "資工二(Monash)",
-            "scr_period": "(二)09     行政二館104-電腦實習室 (三)09-10 行政二館104-電腦實習室 林立謙",
+            "scr_period": "(二)08     資電118(電腦實習室) (三)09-10 行政二館104-電腦實習室 林立謙",
             "scr_precnt": 30.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -1999,7 +1999,7 @@
             "sub_id": "59472",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "林立謙",
             "scr_date": "全學期"
         },
@@ -2022,7 +2022,7 @@
             "sub_id": "59750",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "林明言",
             "scr_date": "全學期"
         },
@@ -2045,7 +2045,7 @@
             "sub_id": "70550",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "林立謙",
             "scr_date": "全學期"
         },
@@ -2128,7 +2128,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "電機一(UQ)",
-            "scr_period": "(一)09     資電502 (四)06-07 資電502 陳德生",
+            "scr_period": "(一)09     V003教室(共善樓) (四)06-07 資電502 陳德生",
             "scr_precnt": 72.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -2229,7 +2229,7 @@
             "sub_id": "26392",
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
-            "scr_english": "N",
+            "scr_english": "Y",
             "scr_teacher": "王益文",
             "scr_date": "全學期"
         },

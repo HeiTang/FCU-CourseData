@@ -1,6 +1,6 @@
 {
     "message": "",
-    "total": 623,
+    "total": 626,
     "items": [
         {
             "scr_selcode": "1967",
@@ -6075,6 +6075,29 @@
             "scr_date": "全學期"
         },
         {
+            "scr_selcode": "3438",
+            "sub_id3": "ELEN3007",
+            "sub_name": "奈米應用概論",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "電子三甲",
+            "scr_period": "(一)06-08 科航B102",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": "高銘政老師授課",
+            "unt_ls": 4502,
+            "cls_id": "CE09131",
+            "sub_id": "17334",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": " ",
+            "scr_date": "全學期"
+        },
+        {
             "scr_selcode": "1449",
             "sub_id3": "ELEN4926",
             "sub_name": "專題研究(一)",
@@ -6305,6 +6328,29 @@
             "scr_date": "全學期"
         },
         {
+            "scr_selcode": "3438",
+            "sub_id3": "ELEN3007",
+            "sub_name": "奈米應用概論",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "電子三乙",
+            "scr_period": "(一)06-08 科航B102",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": "高銘政老師授課",
+            "unt_ls": 4502,
+            "cls_id": "CE09132",
+            "sub_id": "17334",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": " ",
+            "scr_date": "全學期"
+        },
+        {
             "scr_selcode": "1451",
             "sub_id3": "ELEN4926",
             "sub_name": "專題研究(一)",
@@ -6532,6 +6578,29 @@
             "scr_ldl": "課堂教學",
             "scr_english": "N",
             "scr_teacher": "何家淮",
+            "scr_date": "全學期"
+        },
+        {
+            "scr_selcode": "3438",
+            "sub_id3": "ELEN3007",
+            "sub_name": "奈米應用概論",
+            "scr_credit": 3.0,
+            "scj_scr_mso": "選修",
+            "scr_examid": "否",
+            "scr_examfn": "否",
+            "scr_exambf": "否",
+            "cls_name": "電子三丙",
+            "scr_period": "(一)06-08 科航B102",
+            "scr_precnt": 60.0,
+            "scr_acptcnt": 0.0,
+            "scr_remarks": "高銘政老師授課",
+            "unt_ls": 4502,
+            "cls_id": "CE09133",
+            "sub_id": "17334",
+            "scr_dup": "001",
+            "scr_ldl": "課堂教學",
+            "scr_english": "N",
+            "scr_teacher": " ",
             "scr_date": "全學期"
         },
         {
