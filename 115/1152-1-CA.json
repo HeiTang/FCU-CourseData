@@ -2358,7 +2358,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "纖複二",
-            "scr_period": "(二)09     忠203",
+            "scr_period": "(二)09     忠203 莊誌銘",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": null,
@@ -2368,7 +2368,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "莊誌銘",
             "scr_date": "全學期"
         },
         {
@@ -7510,7 +7510,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "精密系統一學位學程",
-            "scr_period": "(二)06-08 工108",
+            "scr_period": "(二)06-08 工108 何鴻鈞",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7520,7 +7520,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "何鴻鈞",
             "scr_date": "全學期"
         },
         {
@@ -7648,7 +7648,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "精密系統二學位學程",
-            "scr_period": "(一)06-08 語203",
+            "scr_period": "(一)06-08 語203 王進鴻",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7658,7 +7658,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "王進鴻",
             "scr_date": "全學期"
         },
         {
@@ -7671,7 +7671,7 @@
             "scr_examfn": "否",
             "scr_exambf": "否",
             "cls_name": "精密系統二學位學程",
-            "scr_period": "(三)06-07 工302",
+            "scr_period": "(三)06-07 工302 吳姝蒨",
             "scr_precnt": 60.0,
             "scr_acptcnt": 0.0,
             "scr_remarks": " ",
@@ -7681,7 +7681,7 @@
             "scr_dup": "001",
             "scr_ldl": "課堂教學",
             "scr_english": "N",
-            "scr_teacher": " ",
+            "scr_teacher": "吳姝蒨",
             "scr_date": "全學期"
         },
         {
